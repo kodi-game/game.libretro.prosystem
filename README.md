@@ -8,7 +8,7 @@ Place *7800 BIOS (U).rom* (optional) in the emulator's userdata folder.
 
 ### License
 
-GPLv2
+GPL-2.0-or-later
 
 ### Icon
 
